@@ -1,0 +1,46 @@
+name: Task
+description: Uma task do plano de implementação (vira um PR para main).
+title: "tipo: descrição curta"
+body:
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: Por que a task existe e onde ela entra no plano.
+    validations:
+      required: true
+  - type: textarea
+    id: o-que-fazer
+    attributes:
+      label: O que fazer
+      description: Arquivos a criar ou modificar e o comportamento esperado.
+    validations:
+      required: true
+  - type: textarea
+    id: criterios-de-aceite
+    attributes:
+      label: Critérios de aceite
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: testes-esperados
+    attributes:
+      label: Testes esperados
+      description: Testes unitários, de componente e E2E que a task adiciona.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencias
+    attributes:
+      label: Dependências
+      description: Tasks ou conteúdo externo que precisam vir antes.
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Referências
+      value: |
+        - Spec: `docs/superpowers/specs/2026-12-22-ranking-dyno-design.md`
+        - Plano: `docs/superpowers/plans/2026-12-22-ranking-dyno.md` — seção da task correspondente
+        - Mockups: `docs/superpowers/specs/mockups/`
