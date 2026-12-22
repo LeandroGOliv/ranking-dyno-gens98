@@ -16,7 +16,7 @@ export function BrushLabel({ children, as: Tag = 'span', className }: BrushLabel
         'inline-block max-w-full -rotate-[1.5deg] -skew-x-12 py-px pr-[1.4em] pl-2',
         'font-display text-lg leading-snug font-black [overflow-wrap:anywhere] text-white uppercase italic md:text-xl',
         'bg-[linear-gradient(90deg,var(--color-primary)_0%,#c00_85%,transparent_100%)]',
-        '[clip-path:polygon(2%_0,100%_8%,96%_100%,0_92%)]',
+        '[clip-path:polygon(2%_0,100%_2px,96%_100%,0_calc(100%-2px))]',
         className,
       )}
     >
