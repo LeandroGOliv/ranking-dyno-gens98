@@ -66,4 +66,4 @@ conteúdo (links, arquivos, textos) fica em `pendencias.md`.
 
 ## Tasks 12 e 13
 
-Não iniciadas: a #12 depende da planilha dos carros e a #13 dos arquivos e links oficiais.
+Não iniciadas: a #12 depende da planilha dos carros e a #13 dos arquivos oficiais.

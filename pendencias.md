@@ -27,3 +27,8 @@ valor provisório, registre aqui; ao resolver, apague o item. No fim do projeto 
 - [ ] **Planilha dos carros** (os 46 que já passaram e os próximos) — Task 12.
 - [ ] **Playlist do evento** no YouTube, se existir — preencher `playlistId` em `src/data/channel.ts`.
 - [ ] **Textos** da home e da página de apoiadores — são rascunhos, listados em `decisoes.md`.
+
+## Vercel
+
+- [ ] **Prévia no WhatsApp** — os previews da Vercel pedem login, então testar em produção:
+      `https://ranking-dyno-gens98.leandrogoliv.dev.br/`.
