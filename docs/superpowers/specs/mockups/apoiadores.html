@@ -1,0 +1,102 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,500;0,700;0,800;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+  .g98 { --red:#e10600; --red2:#ff2a1f; --bg:#0a0a0b; --card:#141416; font-family:'Saira Condensed', Impact, sans-serif; color:#f2f2f2; }
+  .row3 { display:grid; grid-template-columns:330px 330px; gap:28px; justify-content:center; margin-bottom:28px; }
+  .phone { background:radial-gradient(120% 50% at 50% 0%, #2a0503 0%, var(--bg) 55%); border:1px solid #2a2a2e; border-radius:22px; overflow:hidden; box-shadow:0 0 0 6px #111, 0 10px 30px rgba(0,0,0,.5); padding-bottom:14px; }
+  .screen { background:radial-gradient(70% 40% at 50% 0%, #2a0503 0%, var(--bg) 65%); border:1px solid #2a2a2e; border-radius:10px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,.5); max-width:1000px; margin:0 auto; padding-bottom:24px; }
+  .bar { height:22px; background:#1b1b1e; display:flex; align-items:center; gap:5px; padding:0 10px; }
+  .bar i { width:8px; height:8px; border-radius:50%; background:#444; display:block; }
+  .nav { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; border-bottom:1px solid #1f1f22; }
+  .logo { font-weight:900; font-style:italic; font-size:17px; line-height:.9; text-transform:uppercase; }
+  .logo b { color:var(--red2); }
+  .links { display:flex; gap:20px; font-weight:700; text-transform:uppercase; font-size:13px; color:#bbb; }
+  .links .on { color:#fff; border-bottom:2px solid var(--red); }
+  .title { font-weight:900; font-style:italic; font-size:30px; text-transform:uppercase; text-align:center; margin:16px 0 4px; }
+  .title span { color:var(--red2); }
+  .lead { font-family:system-ui, sans-serif; font-size:12px; color:#aaa; text-align:center; margin:0 16px 14px; }
+  .logo-img { background-image:url(/files/exemplo-ranking-dyno-patrocinadores.png); background-size:486% 491%; background-repeat:no-repeat; aspect-ratio:1/1; border-radius:6px; }
+  .s1{background-position:5.7% 42.6%} .s2{background-position:34.9% 42.6%} .s3{background-position:64% 42.6%} .s4{background-position:93.4% 42.6%}
+  .s5{background-position:5.7% 72%} .s6{background-position:34.9% 72%} .s7{background-position:64% 72%} .s8{background-position:93.4% 72%}
+  /* A grid */
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:0 14px; }
+  .sp { background:var(--card); border:1px solid rgba(225,6,0,.5); border-radius:10px; padding:6px; box-shadow:0 0 14px rgba(225,6,0,.2), inset 0 -18px 30px -22px rgba(225,6,0,.6); text-align:center; }
+  .sp .n { font-weight:800; text-transform:uppercase; font-size:13px; margin-top:4px; }
+  .sp .ig { font-family:system-ui, sans-serif; font-size:10.5px; color:#aaa; text-decoration:underline; text-decoration-color:#444; }
+  .desk .grid { grid-template-columns:repeat(4, 1fr); gap:16px; max-width:760px; margin:0 auto; padding:0; }
+  .desk .nav { padding:14px 32px; }
+  .desk .title { font-size:40px; margin-top:24px; }
+  .desk .lead { font-size:14px; margin-bottom:22px; }
+  .desk .sp .n { font-size:16px; } .desk .sp .ig { font-size:12px; }
+  /* B list */
+  .list { padding:0 12px; }
+  .li { display:flex; gap:10px; align-items:center; background:var(--card); border:1px solid #26262a; border-left:3px solid var(--red); border-radius:8px; padding:8px; margin-bottom:8px; }
+  .li .logo-img { width:74px; flex:none; }
+  .li .t { flex:1; min-width:0; }
+  .li .n { font-weight:800; text-transform:uppercase; font-size:16px; }
+  .li .d { font-family:system-ui, sans-serif; font-size:11px; color:#aaa; line-height:1.3; margin:2px 0 4px; }
+  .li .lk { display:flex; gap:6px; }
+  .pill { font-size:11px; font-weight:800; text-transform:uppercase; padding:1px 8px; border-radius:4px; border:1px solid #444; color:#ddd; }
+  .lbl { font-weight:700; margin:10px 0 2px; }
+</style>
+
+<h2>Página de apoiadores</h2>
+<p class="subtitle">Os logos aqui são recortes da arte do vídeo (por isso a qualidade) — no site entram os arquivos originais. Clique na opção que preferir.</p>
+
+<div class="g98">
+<div class="row3">
+
+  <div class="option" data-choice="grade" onclick="toggleSelect(this)" style="display:block">
+    <div class="phone">
+      <div class="nav"><div class="logo">Gens<b>98</b><br>Ranking Dyno <b>RS</b></div><div style="opacity:.7">☰</div></div>
+      <div class="title">Patroci<span>nadores</span></div>
+      <p class="lead">Quem tornou o Ranking Dyno RS possível. Toque no logo para conhecer.</p>
+      <div class="grid">
+        <div class="sp"><div class="logo-img s1"></div><div class="n">Innate</div><div class="ig">@innate</div></div>
+        <div class="sp"><div class="logo-img s2"></div><div class="n">TorqX</div><div class="ig">@torqx</div></div>
+        <div class="sp"><div class="logo-img s3"></div><div class="n">Postos PR</div><div class="ig">@postospr</div></div>
+        <div class="sp"><div class="logo-img s4"></div><div class="n">Top Street RS</div><div class="ig">@topstreetrs</div></div>
+        <div class="sp"><div class="logo-img s5"></div><div class="n">Pilha's Customs</div><div class="ig">@pilhas</div></div>
+        <div class="sp"><div class="logo-img s6"></div><div class="n">Veloce Pneus</div><div class="ig">veloce.com</div></div>
+      </div>
+    </div>
+    <p class="lbl">A — Grade de logos (igual à arte)</p>
+    <p class="subtitle" style="margin:0">Card neon com logo, nome e @/site. O card inteiro é o link. Simples, fiel ao vídeo.</p>
+  </div>
+
+  <div class="option" data-choice="lista" onclick="toggleSelect(this)" style="display:block">
+    <div class="phone">
+      <div class="nav"><div class="logo">Gens<b>98</b><br>Ranking Dyno <b>RS</b></div><div style="opacity:.7">☰</div></div>
+      <div class="title">Patroci<span>nadores</span></div>
+      <p class="lead">Quem tornou o Ranking Dyno RS possível.</p>
+      <div class="list">
+        <div class="li"><div class="logo-img s1"></div><div class="t"><div class="n">Innate</div><div class="d">Automotive culture — vestuário e acessórios.</div><div class="lk"><span class="pill">Instagram</span><span class="pill">Site</span></div></div></div>
+        <div class="li"><div class="logo-img s2"></div><div class="t"><div class="n">TorqX</div><div class="d">Reprogramação — prêmio do 1º Supremo.</div><div class="lk"><span class="pill">Instagram</span></div></div></div>
+        <div class="li"><div class="logo-img s3"></div><div class="t"><div class="n">Postos PR</div><div class="d">Combustível — 60L para os campeões de categoria.</div><div class="lk"><span class="pill">Instagram</span></div></div></div>
+        <div class="li"><div class="logo-img s4"></div><div class="t"><div class="n">Top Street RS</div><div class="d">201m Outlaw — inscrições para o 3º lugar.</div><div class="lk"><span class="pill">Instagram</span></div></div></div>
+      </div>
+    </div>
+    <p class="lbl">B — Lista com descrição</p>
+    <p class="subtitle" style="margin:0">Logo + nome + uma linha sobre a marca (ou o prêmio que deu) + botões. Valoriza mais cada um, mas precisa de texto pra todos.</p>
+  </div>
+
+</div>
+
+<div class="screen desk">
+  <div class="bar"><i></i><i></i><i></i></div>
+  <div class="nav"><div class="logo">Gens<b>98</b> Ranking Dyno <b>RS</b></div><div class="links"><span>Início</span><span>Ranking</span><span class="on">Apoiadores</span></div></div>
+  <div class="title">Patroci<span>nadores</span></div>
+  <p class="lead">Quem tornou o Ranking Dyno RS possível. Clique no logo para conhecer.</p>
+  <div class="grid">
+    <div class="sp"><div class="logo-img s1"></div><div class="n">Innate</div><div class="ig">@innate</div></div>
+    <div class="sp"><div class="logo-img s2"></div><div class="n">TorqX</div><div class="ig">@torqx</div></div>
+    <div class="sp"><div class="logo-img s3"></div><div class="n">Postos PR</div><div class="ig">@postospr</div></div>
+    <div class="sp"><div class="logo-img s4"></div><div class="n">Top Street RS</div><div class="ig">@topstreetrs</div></div>
+    <div class="sp"><div class="logo-img s5"></div><div class="n">Pilha's Customs</div><div class="ig">@pilhas</div></div>
+    <div class="sp"><div class="logo-img s6"></div><div class="n">Veloce Pneus</div><div class="ig">veloce.com</div></div>
+    <div class="sp"><div class="logo-img s7"></div><div class="n">Benditas Lasanhas</div><div class="ig">@benditaslasanhas</div></div>
+    <div class="sp"><div class="logo-img s8"></div><div class="n">JF Car Studio</div><div class="ig">@jfcarstudio</div></div>
+  </div>
+</div>
+<p class="lbl" style="text-align:center">Desktop (opção A) — 4 por linha, como na arte</p>
+</div>
