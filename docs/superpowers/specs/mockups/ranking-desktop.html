@@ -1,0 +1,50 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,500;0,700;0,800;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+  .g98 { --red:#e10600; --red2:#ff2a1f; --bg:#0a0a0b; font-family:'Saira Condensed', Impact, sans-serif; color:#f2f2f2; }
+  .screen { background:radial-gradient(70% 40% at 50% 0%, #2a0503 0%, var(--bg) 65%); border:1px solid #2a2a2e; border-radius:10px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,.5); margin:0 auto; max-width:1000px; }
+  .bar { height:22px; background:#1b1b1e; display:flex; align-items:center; gap:5px; padding:0 10px; }
+  .bar i { width:8px; height:8px; border-radius:50%; background:#444; display:block; }
+  .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 32px; border-bottom:1px solid #1f1f22; }
+  .logo { font-weight:900; font-style:italic; font-size:20px; line-height:.9; text-transform:uppercase; }
+  .logo b { color:var(--red2); }
+  .links { display:flex; gap:22px; font-weight:700; text-transform:uppercase; font-size:14px; color:#bbb; }
+  .links .on { color:#fff; border-bottom:2px solid var(--red); }
+  .col { max-width:680px; margin:0 auto; padding:24px 0 30px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; justify-content:center; }
+  .tab { white-space:nowrap; font-size:13px; font-weight:700; text-transform:uppercase; padding:6px 12px; border:1px solid #333; border-radius:4px; transform:skewX(-10deg); color:#bbb; }
+  .tab.on { background:var(--red); border-color:var(--red); color:#fff; box-shadow:0 0 12px rgba(225,6,0,.6); }
+  .cat-title { font-weight:900; font-style:italic; font-size:38px; text-transform:uppercase; margin:0 0 8px; text-align:center; }
+  .cat-title span { color:var(--red2); }
+  .ig { font-family:system-ui, sans-serif; font-size:12px; color:#aaa; text-decoration:underline; text-decoration-color:#444; }
+  .whp { font-weight:900; font-style:italic; line-height:1; font-size:32px; text-align:right; }
+  .whp small { font-size:.45em; font-weight:700; color:#ccc; margin-left:2px; font-style:normal; }
+  .row { display:flex; align-items:center; gap:14px; padding:11px 8px; border-bottom:1px solid #222; }
+  .pos { width:40px; font-weight:900; font-style:italic; font-size:32px; color:#555; text-align:center; }
+  .row.p1 .pos { color:#fff; text-shadow:0 0 10px var(--red); }
+  .mid { flex:1; min-width:0; }
+  .brush { display:inline-block; background:linear-gradient(90deg, var(--red) 0%, #c00 85%, transparent 100%); color:#fff; font-weight:900; font-style:italic; text-transform:uppercase; font-size:20px; padding:1px 22px 1px 8px; transform:skewX(-12deg) rotate(-1.5deg); clip-path:polygon(2% 0, 100% 8%, 96% 100%, 0 92%); white-space:nowrap; }
+  .meta { margin-top:4px; padding-left:4px; display:flex; gap:8px; align-items:center; }
+  .tag { font-size:11px; font-weight:700; text-transform:uppercase; border:1px solid #444; color:#ccc; padding:0 6px; border-radius:3px; }
+  .yt { width:32px; height:22px; flex:none; }
+</style>
+
+<h2>Desktop — uma linha por carro, centralizado</h2>
+<p class="subtitle">Coluna central com ~680px de largura: mais comprida que no celular, sem esticar até as bordas. Tablet e celular seguem a mesma lógica, só mais estreitos.</p>
+
+<div class="g98">
+<div class="screen">
+  <div class="bar"><i></i><i></i><i></i></div>
+  <div class="nav"><div class="logo">Gens<b>98</b> Ranking Dyno <b>RS</b></div><div class="links"><span>Início</span><span class="on">Ranking</span><span>Apoiadores</span></div></div>
+  <div class="col">
+    <div class="tabs"><span class="tab on">Supremo</span><span class="tab">Dianteira Turbo</span><span class="tab">Dianteira Aspirado</span><span class="tab">Traseira Turbo</span><span class="tab">Traseira Aspirado</span></div>
+    <div class="cat-title">Ranking <span>Supremo</span></div>
+    <div class="row p1"><div class="pos">1</div><div class="mid"><span class="brush">Opala 6cc Turbo</span><div class="meta"><span class="tag">Traseira Turbo</span><span class="ig">@opalao_turbo</span></div></div><div class="whp">689<small>whp</small></div><svg class="yt" viewBox="0 0 30 21"><rect width="30" height="21" rx="5" fill="#f00"/><path d="M12 6l8 4.5-8 4.5z" fill="#fff"/></svg></div>
+    <div class="row"><div class="pos">2</div><div class="mid"><span class="brush">Gol GTI 2.0T</span><div class="meta"><span class="tag">Dianteira Turbo</span><span class="ig">@golgti_turbo</span></div></div><div class="whp">412<small>whp</small></div><svg class="yt" viewBox="0 0 30 21"><rect width="30" height="21" rx="5" fill="#f00"/><path d="M12 6l8 4.5-8 4.5z" fill="#fff"/></svg></div>
+    <div class="row"><div class="pos">3</div><div class="mid"><span class="brush">Maverick V8</span><div class="meta"><span class="tag">Traseira Asp.</span><span class="ig">@maverick302</span></div></div><div class="whp">371<small>whp</small></div><svg class="yt" viewBox="0 0 30 21"><rect width="30" height="21" rx="5" fill="#f00"/><path d="M12 6l8 4.5-8 4.5z" fill="#fff"/></svg></div>
+    <div class="row"><div class="pos">4</div><div class="mid"><span class="brush">Vectra GSI</span><div class="meta"><span class="tag">Dianteira Turbo</span><span class="ig">@vectragsi.rs</span></div></div><div class="whp">358<small>whp</small></div><svg class="yt" viewBox="0 0 30 21"><rect width="30" height="21" rx="5" fill="#f00"/><path d="M12 6l8 4.5-8 4.5z" fill="#fff"/></svg></div>
+    <div class="row"><div class="pos">5</div><div class="mid"><span class="brush">BMW 325i E30</span><div class="meta"><span class="tag">Traseira Asp.</span><span class="ig">@e30.rs</span></div></div><div class="whp">302<small>whp</small></div><svg class="yt" viewBox="0 0 30 21"><rect width="30" height="21" rx="5" fill="#f00"/><path d="M12 6l8 4.5-8 4.5z" fill="#fff"/></svg></div>
+    <div class="row"><div class="pos">6</div><div class="mid"><span class="brush">Uno Turbo i.e.</span><div class="meta"><span class="tag">Dianteira Turbo</span><span class="ig">@unoturbo_ie</span></div></div><div class="whp">301<small>whp</small></div><svg class="yt" viewBox="0 0 30 21"><rect width="30" height="21" rx="5" fill="#f00"/><path d="M12 6l8 4.5-8 4.5z" fill="#fff"/></svg></div>
+  </div>
+</div>
+</div>
