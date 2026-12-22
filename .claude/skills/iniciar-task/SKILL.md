@@ -1,6 +1,6 @@
 ---
 name: iniciar-task
-description: Executa uma task do plano (issue #N do GitHub) de ponta a ponta até abrir o PR. Use quando pedirem "iniciar task #N", "começar issue N" ou "fazer a task N".
+description: 'Executa uma task do plano (issue #N do GitHub) de ponta a ponta até abrir o PR. Use quando pedirem "iniciar task #N", "começar issue N" ou "fazer a task N".'
 ---
 
 # Iniciar task
