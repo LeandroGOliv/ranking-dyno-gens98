@@ -12,8 +12,9 @@ valor provisório, registre aqui; ao resolver, apague o item. No fim do projeto 
 
 ## Arquivos que faltam
 
-- [ ] **Foto/logo do canal** (`public/foto-canal.jpg`) — usada no card do canal da home (Task 8) e
-      como favicon (Task 11). Hoje o site está sem favicon.
+- [ ] **Foto/logo do canal em resolução maior** — a atual (`public/foto-canal.jpg`) tem 160×160, o
+      que basta para o favicon (`public/favicon.png`, 64×64) mas fica pequeno para o card da home
+      (Task 8) e para a `og-image` (Task 11).
 - [ ] **Logo do evento** em boa resolução (Task 13).
 - [ ] **Logos dos patrocinadores** em arquivos separados, PNG transparente ou SVG, com nome
       `<sponsor.id>.<ext>` em `public/sponsors/` (Task 13).
