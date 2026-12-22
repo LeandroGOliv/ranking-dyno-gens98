@@ -1,0 +1,4 @@
+pnpm-lock.yaml
+src/routeTree.gen.ts
+# Reference documents (spec, plan and HTML mockups) keep their authored formatting.
+docs/superpowers/
