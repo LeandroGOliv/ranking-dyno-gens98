@@ -13,6 +13,8 @@ valor provisório, registre aqui; ao resolver, apague o item. No fim do projeto 
 - [ ] **Carros de exemplo** — `src/data/cars.ts` tem 16 carros fictícios (Instagram `exemplo_*` e vídeos
       `exemplo` não existem). Substituir pelos reais na Task 12.
 
+- [ ] **Logos dos patrocinadores** — `public/sponsors/*.png` são recortes de 181×181 da arte dos vídeos.
+
 ## Arquivos que faltam
 
 - [ ] **Foto/logo do canal em resolução maior** — a atual (`public/foto-canal.jpg`) tem 160×160, o
@@ -25,6 +27,5 @@ valor provisório, registre aqui; ao resolver, apague o item. No fim do projeto 
 ## Conteúdo
 
 - [ ] **Planilha dos carros** (os 46 que já passaram e os próximos) — Task 12.
-- [ ] **Links de cada patrocinador** (Instagram ou site) — Task 13.
 - [ ] **Playlist do evento** no YouTube, se existir — Task 8.
 - [ ] **Textos** da home e da página de patrocinadores — Tasks 8 e 9.
