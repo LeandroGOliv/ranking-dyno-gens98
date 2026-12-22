@@ -31,6 +31,6 @@ test.describe('menu mobile', () => {
 
     await expect(page).toHaveURL('/apoiadores')
     await expect(menu).toBeHidden()
-    await expect(page.getByRole('heading', { level: 1, name: 'Patrocinadores' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Apoiadores' })).toBeVisible()
   })
 })
