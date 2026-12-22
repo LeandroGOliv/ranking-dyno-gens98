@@ -16,6 +16,9 @@ declare module '@tanstack/react-router' {
 const rootElement = document.getElementById('root')
 if (!rootElement) throw new Error('Root element #root not found')
 
+// The static title serves link previews; from here on <HeadContent /> owns it.
+document.querySelector('title')?.remove()
+
 createRoot(rootElement).render(
   <StrictMode>
     <RouterProvider router={router} />
