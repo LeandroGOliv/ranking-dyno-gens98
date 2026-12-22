@@ -36,3 +36,15 @@ conteúdo (links, arquivos, textos) fica em `pendencias.md`.
   dois arquivos iguais).
 - **Prêmios alinhados no desktop**, como você pediu. No lugar das siglas, o bloco do Supremo mostra a
   frase "Todas as categorias juntas", para não sobrar um vão entre o título e os prêmios.
+
+## Task 10: skill `adicionar-carros`
+
+- **Testes E2E do ranking leem de `cars.ts`.** Eles fixavam os 16 carros de exemplo, então o primeiro PR
+  de dados reais já quebraria o CI.
+- **Avisos além dos pedidos na issue:** whp abaixo de 40 ou acima de 1500, unidade diferente de whp e
+  número que pode ser lido de duas formas (`1.012`). Os limites são estimativas; ajuste se fizer sentido.
+- **Nome todo em maiúsculas** é ajustado (`GOL GTI` → `Gol GTI`) com aviso na conferência. O site mostra
+  em maiúsculas de qualquer jeito.
+- **Correção de um carro já cadastrado** também passa pela skill, sempre com confirmação.
+- **Ensaio a seco feito por mim, sem um agente separado:** 3 carros, nos modos "acrescentar" e "primeira
+  carga". Vale acompanhar de perto o primeiro uso com a planilha real.
