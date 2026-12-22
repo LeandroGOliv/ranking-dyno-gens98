@@ -1,9 +1,7 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, redirect } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/ranking/')({
-  component: RankingIndexPage,
+  beforeLoad: () => {
+    throw redirect({ to: '/ranking/$slug', params: { slug: 'supremo' }, replace: true })
+  },
 })
-
-function RankingIndexPage() {
-  return <h1>Ranking</h1>
-}

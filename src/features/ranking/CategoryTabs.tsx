@@ -1,4 +1,5 @@
 import { Link } from '@tanstack/react-router'
+import { useEffect, useRef } from 'react'
 
 import { categories, type RankingSlug } from '@/data/categories'
 
@@ -13,8 +14,25 @@ type CategoryTabsProps = {
 
 /** Slanted ranking tabs: one scrollable line on mobile, wrapped and centered from `md` up. */
 export function CategoryTabs({ active }: CategoryTabsProps) {
+  const navRef = useRef<HTMLElement>(null)
+
+  // On mobile the active tab may start off-screen, e.g. when opening /ranking/ttt directly.
+  useEffect(() => {
+    const nav = navRef.current
+    const tab = nav?.querySelector('[aria-current="page"]')
+    if (!nav || !tab) return
+
+    const navBox = nav.getBoundingClientRect()
+    const tabBox = tab.getBoundingClientRect()
+    nav.scrollLeft += tabBox.left + tabBox.width / 2 - (navBox.left + navBox.width / 2)
+  }, [active])
+
   return (
-    <nav aria-label="Categorias" className="-mx-4 overflow-x-auto [scrollbar-width:none] md:mx-0">
+    <nav
+      ref={navRef}
+      aria-label="Categorias"
+      className="-mx-4 [scrollbar-width:none] overflow-x-auto md:-mx-12"
+    >
       <ul className="flex w-max gap-2 px-5 py-3 md:w-auto md:flex-wrap md:justify-center md:px-0">
         {tabs.map(({ slug, label }) => (
           <li key={slug}>
