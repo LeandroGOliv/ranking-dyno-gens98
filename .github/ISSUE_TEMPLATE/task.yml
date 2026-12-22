@@ -1,6 +1,6 @@
 name: Task
 description: Uma task do plano de implementação (vira um PR para main).
-title: "tipo: descrição curta"
+title: 'tipo: descrição curta'
 body:
   - type: textarea
     id: contexto

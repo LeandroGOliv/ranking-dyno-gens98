@@ -43,17 +43,17 @@ Verificação antes de abrir PR (os que já existirem):
 
 ### Labels
 
-| Label                                         | Quando usar                                                  |
-| --------------------------------------------- | ------------------------------------------------------------ |
-| `feat`, `chore`, `test`, `ci`, `docs`         | tipo da task (igual ao prefixo da branch/commit)             |
-| `infra`                                       | área: configuração, tooling, CI, deploy                      |
-| `design`                                      | área: identidade visual e layout                             |
-| `dados`                                       | área: dados e regras do ranking (`src/data/`, schemas)       |
-| `ranking`                                     | área: página de ranking                                      |
-| `home`                                        | área: página inicial                                         |
-| `apoiadores`                                  | área: página de patrocinadores                               |
-| `skills`                                      | área: skills do projeto (`.claude/skills/`)                  |
-| `bloqueada`                                   | aguardando conteúdo externo (planilha, logos, links)         |
+| Label                                 | Quando usar                                            |
+| ------------------------------------- | ------------------------------------------------------ |
+| `feat`, `chore`, `test`, `ci`, `docs` | tipo da task (igual ao prefixo da branch/commit)       |
+| `infra`                               | área: configuração, tooling, CI, deploy                |
+| `design`                              | área: identidade visual e layout                       |
+| `dados`                               | área: dados e regras do ranking (`src/data/`, schemas) |
+| `ranking`                             | área: página de ranking                                |
+| `home`                                | área: página inicial                                   |
+| `apoiadores`                          | área: página de patrocinadores                         |
+| `skills`                              | área: skills do projeto (`.claude/skills/`)            |
+| `bloqueada`                           | aguardando conteúdo externo (planilha, logos, links)   |
 
 Toda issue leva uma label de tipo e uma de área; `bloqueada` sai quando o conteúdo chega.
 
