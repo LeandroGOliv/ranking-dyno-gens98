@@ -88,7 +88,7 @@ Sem código de app. Entrega as regras e ferramentas de processo que todas as out
   4. rodar a verificação das Restrições globais; corrigir até verde;
   5. `git push -u origin <branch>`; `gh pr create --base main` usando o template, `Closes #<N>`, prints quando houver UI;
   6. nunca fazer merge, nunca adicionar atribuição de IA; reportar o link do PR.
-- [ ] **Passo 5: labels** (via `gh label create`, uma vez; documentar o comando no `CLAUDE.md`): tipo `feat`, `chore`, `test`, `ci`, `docs`; área `infra`, `design`, `dados`, `ranking`, `home`, `apoiadores`, `skills`; `bloqueada` (aguardando conteúdo externo).
+- [ ] **Passo 5: labels** — já criadas no GitHub junto com as issues; só documentar no `CLAUDE.md` quais existem e quando usar: tipo `feat`, `chore`, `test`, `ci`, `docs`; área `infra`, `design`, `dados`, `ranking`, `home`, `apoiadores`, `skills`; `bloqueada` (aguardando conteúdo externo).
 - [ ] **Passo 6: verificar** — `git ls-files --eol` mostra `lf` nos arquivos de texto novos; template de PR aparece ao abrir PR desta própria task.
 - [ ] **Passo 7: commit e PR** — `chore: adiciona convenções do repositório`.
 
