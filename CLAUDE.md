@@ -8,6 +8,8 @@ testes; deploy estático na Vercel.
 - Spec (ler antes de qualquer task): `docs/superpowers/specs/2026-12-22-ranking-dyno-design.md`
 - Mockups: `docs/superpowers/specs/mockups/`
 - Plano (uma seção por task): `docs/superpowers/plans/2026-12-22-ranking-dyno.md`
+- Pendências (TODOs, links provisórios, arquivos que faltam): `pendencias.md`. Todo `// TODO` ou valor
+  provisório deixado no código entra lá; ao resolver, o item sai.
 
 Para executar uma task, use a skill `iniciar-task`.
 
