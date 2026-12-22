@@ -80,8 +80,13 @@ test('no desktop as abas cabem em uma linha', async ({ page, isMobile }) => {
 
   const tabs = page.getByRole('navigation', { name: 'Categorias' }).getByRole('listitem')
   await expect(tabs).toHaveCount(5)
-  const tops = await tabs.evaluateAll((items) =>
-    items.map((item) => item.getBoundingClientRect().top),
-  )
-  expect(new Set(tops).size).toBe(1)
+  // Polls because the fallback font is wider and wraps the tabs until Saira Condensed loads.
+  await expect
+    .poll(async () => {
+      const tops = await tabs.evaluateAll((items) =>
+        items.map((item) => item.getBoundingClientRect().top),
+      )
+      return new Set(tops).size
+    })
+    .toBe(1)
 })
