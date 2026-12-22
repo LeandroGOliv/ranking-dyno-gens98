@@ -81,7 +81,8 @@ src/data/                    # schema.ts + dados (categories, cars, sponsors, pr
 src/lib/                     # utilitários (links.ts)
 src/test/setup.ts            # jest-dom
 e2e/                         # testes Playwright
-public/                      # favicon, og-image, logos (sponsors/), foto do canal
+public/                      # favicon, og-image, logo do evento, logos (sponsors/), foto do canal
+scripts/                     # og-image.mjs (gera public/og-image.png)
 .claude/skills/              # iniciar-task, adicionar-carros
 ```
 
