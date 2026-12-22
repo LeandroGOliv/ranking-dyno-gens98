@@ -62,6 +62,7 @@ describe('sponsorSchema', () => {
   it.each([
     ['nome vazio', { name: '' }],
     ['logo vazio', { logo: '' }],
+    ['url provisória', { url: '#' }],
     ['url sem protocolo', { url: 'veloce.com' }],
     ['url que não é web', { url: 'javascript:alert(1)' }],
   ])('rejeita %s', (_, overrides) => {
