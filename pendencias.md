@@ -10,6 +10,9 @@ valor provisório, registre aqui; ao resolver, apague o item. No fim do projeto 
       `https://www.instagram.com/gens98/` (`// TODO confirmar`). Confirmar os endereços reais; a Task 8
       passa a ler de `src/data/channel.ts`.
 
+- [ ] **Carros de exemplo** — `src/data/cars.ts` tem 16 carros fictícios (Instagram `exemplo_*` e vídeos
+      `exemplo` não existem). Substituir pelos reais na Task 12.
+
 ## Arquivos que faltam
 
 - [ ] **Foto/logo do canal em resolução maior** — a atual (`public/foto-canal.jpg`) tem 160×160, o
