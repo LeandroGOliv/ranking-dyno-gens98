@@ -18,9 +18,9 @@ conteúdo (links, arquivos, textos) fica em `pendencias.md`.
 
 ## Task 8: página inicial
 
-- **Textos (rascunho para revisar):**
-  - Título: "Quem tem mais cavalo na roda?"
-  - Apresentação: "O Ranking Dyno RS é o evento gratuito do canal Gens98: os carros da galera sobem no
+- **Textos (revisados em 23/12/2026):**
+  - Título: "Quem tem mais potência?"
+  - Apresentação: "O Ranking Dyno RS é o evento gratuito do canal Gens98: os carros sobem no
     dinamômetro, uma passada cada, e a potência nas rodas (whp) define o ranking de cada categoria e
     o Ranking Supremo."
   - Canal: "Carros, projetos e o Ranking Dyno RS."
@@ -30,7 +30,8 @@ conteúdo (links, arquivos, textos) fica em `pendencias.md`.
   cortado embaixo. Uma versão em PNG transparente dispensa esse efeito.
 - **Cores dos botões YouTube e Instagram** um pouco mais escuras que no mockup, para o texto branco ter
   contraste suficiente.
-- **Playlist:** a incorporação está pronta e aparece quando `playlistId` for preenchido em
+- **"Assistir no YouTube"** abre a playlist do evento (`playlistUrl`).
+- **Playlist incorporada:** a incorporação está pronta e aparece quando `playlistId` for preenchido em
   `src/data/channel.ts`.
 - **`foto-canal.jpg` virou `channel.jpg`** em `public/` (o plano pedia uma cópia; renomeei para não ter
   dois arquivos iguais).
@@ -56,12 +57,11 @@ conteúdo (links, arquivos, textos) fica em `pendencias.md`.
   página. Prévia por página exigiria gerar um HTML para cada rota.
 - **Descrição (rascunho):** "O evento gratuito do canal Gens98: carros no dinamômetro, potência nas rodas
   e o ranking de cada categoria. Veja quem lidera."
-- **Imagem da prévia:** logo do evento e "Quem tem mais cavalo na roda?". É gerada por
+- **Imagem da prévia:** logo do evento e "Quem tem mais potência?". É gerada por
   `node scripts/og-image.mjs`; rode de novo quando a logo oficial chegar.
 - **Endereço da imagem:** vem das variáveis da Vercel no build, então um domínio próprio configurado lá
   funciona sem mudar o código.
-- **Falta testar no WhatsApp.** Precisa ser feito por você. Se o preview da Vercel pedir login, a prévia
-  não carrega nele; nesse caso, teste em produção depois do merge.
+- **Prévia no WhatsApp** conferida pelo mantenedor em 23/12/2026.
 - **Favicon** continua o da Task 5, já feito a partir da foto do canal.
 
 ## Tasks 12 e 13
