@@ -124,10 +124,10 @@ Navegação no topo: **Início · Ranking · Apoiadores** (rótulo final de "Apo
   (ex.: "TDT · Dianteira Turbo"); no celular as abas rolam horizontalmente.
 - Título grande da aba atual (ex.: "Ranking **Supremo**", "Dianteira **Turbo**").
 - **Uma linha por carro**, em todos os tamanhos de tela:
-  `posição · [faixa com nome do carro] + @instagram · whp · ícone YouTube`
+  `posição · [faixa com nome do carro] + @instagram · whp e torque (kgf.m) · ícone YouTube`
   - posição grande em itálico; o 1º lugar com brilho;
   - `@instagram` é link para o perfil (opcional — some se não houver);
-  - whp com até uma casa decimal, sem arredondar (ex.: `132,5`), formato pt-BR;
+  - whp e torque com até duas casas decimais, sem arredondar (ex.: `152,72`), formato pt-BR;
   - ícone do YouTube abre o vídeo da passada, pode conter o minuto (`?t=`) (opcional — some se não houver);
   - no **Supremo**, cada linha mostra uma etiqueta pequena com a **sigla** da categoria.
 - Mostra **só o nome do carro** (sem nome do dono).
@@ -178,7 +178,8 @@ interface Car {
   id: string          // slug único, ex. 'gol-gti-20t'
   name: string        // nome do carro/projeto como aparece na faixa
   category: CategoryId
-  whp: number         // > 0, até 1 casa decimal
+  whp: number         // > 0, até 2 casas decimais
+  torque?: number     // kgf.m, > 0, até 2 casas decimais
   instagram?: string  // handle sem '@', ex. 'golgti_turbo'
   videoUrl?: string   // URL do YouTube (youtube.com ou youtu.be), pode ter ?t=
 }
@@ -201,7 +202,7 @@ categoria não exige mexer em layout), os prêmios (Supremo e por categoria) e o
 - **Empate:** mesma posição, e a próxima pula (ex.: 1, 2, 3, 3, 5). Entre empatados, ordem
   alfabética do nome (pt-BR) só para exibição.
 - Supremo = todos os carros; categoria = filtro pela sigla.
-- Validações: `id` único, nome não vazio, categoria válida, whp > 0 com no máximo 1 casa decimal,
+- Validações: `id` único, nome não vazio, categoria válida, whp e torque > 0 com no máximo 2 casas decimais,
   `instagram` sem `@` e sem URL, `videoUrl` de domínio do YouTube.
 
 Até chegarem os dados reais, o site usa **dados de exemplo** (fictícios, claramente marcados).
@@ -266,7 +267,7 @@ Ordem sugerida (cada item = 1 issue = 1 PR):
 - Rodapé: links do canal (YouTube/Instagram) e "© Gens98 Ranking Dyno RS".
 - Na prévia de patrocinadores da home, a grade inteira leva para `/apoiadores`.
 - "Ver ranking" leva para `/ranking/supremo`.
-- whp com no máximo 1 casa decimal; se os dados reais vierem com mais, a regra é revista.
+- whp e torque com no máximo 2 casas decimais, como na planilha real.
 - Empate: mesma posição, próxima pula (1, 2, 3, 3, 5).
 
 ## 12. Deixado para quem implementa
