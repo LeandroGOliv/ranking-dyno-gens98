@@ -6,6 +6,7 @@ import { categories, isRankingSlug, type RankingSlug } from '@/data/categories'
 import { CategoryTabs } from '@/features/ranking/CategoryTabs'
 import { carsForRanking } from '@/features/ranking/ranking'
 import { RankingList } from '@/features/ranking/RankingList'
+import { pageTitle } from '@/lib/pageTitle'
 
 export const Route = createFileRoute('/ranking/$slug')({
   beforeLoad: ({ params }) => {
@@ -16,6 +17,7 @@ export const Route = createFileRoute('/ranking/$slug')({
     }
     return { rankingSlug: slug }
   },
+  head: ({ params }) => ({ meta: [{ title: pageTitle(tabTitleFor(params.slug)) }] }),
   component: RankingPage,
 })
 
@@ -44,4 +46,12 @@ function titleFor(slug: RankingSlug): { lead: string; accent: string } {
 
   const words = category.shortName.split(' ')
   return { lead: words.slice(0, -1).join(' '), accent: words.at(-1) ?? '' }
+}
+
+/** Browser tab title; undefined for a slug that ends up on the 404 page. */
+function tabTitleFor(slug: string): string | undefined {
+  if (slug === 'supremo') return 'Ranking Supremo'
+
+  const category = categories.find((item) => item.slug === slug)
+  return category && `${category.id} · ${category.shortName}`
 }

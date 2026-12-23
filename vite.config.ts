@@ -6,6 +6,8 @@ import { tanstackRouter } from '@tanstack/router-plugin/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
+import { siteUrl } from './src/lib/siteUrl.ts'
+
 export default defineConfig({
   // The router plugin must run before the React plugin.
   plugins: [
@@ -17,6 +19,13 @@ export default defineConfig({
     }),
     react(),
     tailwindcss(),
+    {
+      name: 'site-url',
+      transformIndexHtml: {
+        order: 'pre',
+        handler: (html) => html.replaceAll('%SITE_URL%', siteUrl(process.env)),
+      },
+    },
   ],
   resolve: {
     alias: {

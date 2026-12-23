@@ -48,3 +48,22 @@ conteúdo (links, arquivos, textos) fica em `pendencias.md`.
 - **Correção de um carro já cadastrado** também passa pela skill, sempre com confirmação.
 - **Ensaio a seco feito por mim, sem um agente separado:** 3 carros, nos modos "acrescentar" e "primeira
   carga". Vale acompanhar de perto o primeiro uso com a planilha real.
+
+## Task 11: SEO e compartilhamento
+
+- **Prévia igual para todas as páginas.** WhatsApp e Instagram leem só o HTML estático, então um link de
+  `/ranking/tdt` mostra o mesmo título, texto e imagem da home. O título da aba do navegador muda por
+  página. Prévia por página exigiria gerar um HTML para cada rota.
+- **Descrição (rascunho):** "O evento gratuito do canal Gens98: carros no dinamômetro, potência nas rodas
+  e o ranking de cada categoria. Veja quem lidera."
+- **Imagem da prévia:** logo do evento e "Quem tem mais cavalo na roda?". É gerada por
+  `node scripts/og-image.mjs`; rode de novo quando a logo oficial chegar.
+- **Endereço da imagem:** vem das variáveis da Vercel no build, então um domínio próprio configurado lá
+  funciona sem mudar o código.
+- **Falta testar no WhatsApp.** Precisa ser feito por você. Se o preview da Vercel pedir login, a prévia
+  não carrega nele; nesse caso, teste em produção depois do merge.
+- **Favicon** continua o da Task 5, já feito a partir da foto do canal.
+
+## Tasks 12 e 13
+
+Não iniciadas: a #12 depende da planilha dos carros e a #13 dos arquivos oficiais.

@@ -15,10 +15,10 @@ valor provisório, registre aqui; ao resolver, apague o item. No fim do projeto 
 
 ## Arquivos que faltam
 
-- [ ] **Foto/logo do canal em resolução maior** — a atual (`public/channel.jpg`) tem 160×160, o
-      que basta para o favicon (`public/favicon.png`, 64×64) mas fica pequeno para o card da home
-      (Task 8) e para a `og-image` (Task 11).
-- [ ] **Logo do evento** em boa resolução (Task 13).
+- [ ] **Foto/logo do canal em resolução maior** — a atual (`public/channel.jpg`) tem 160×160: basta para o
+      favicon e o card da home, mas perde nitidez se for exibida maior.
+- [ ] **Logo do evento** em boa resolução (Task 13). Depois de trocar `public/event-logo.png`, gerar a
+      `og-image` de novo com `node scripts/og-image.mjs`.
 - [ ] **Logos dos patrocinadores** em arquivos separados, PNG transparente ou SVG, com nome
       `<sponsor.id>.<ext>` em `public/sponsors/` (Task 13).
 
@@ -27,3 +27,8 @@ valor provisório, registre aqui; ao resolver, apague o item. No fim do projeto 
 - [ ] **Planilha dos carros** (os 46 que já passaram e os próximos) — Task 12.
 - [ ] **Playlist do evento** no YouTube, se existir — preencher `playlistId` em `src/data/channel.ts`.
 - [ ] **Textos** da home e da página de apoiadores — são rascunhos, listados em `decisoes.md`.
+
+## Vercel
+
+- [ ] **Prévia no WhatsApp** — os previews da Vercel pedem login, então testar em produção:
+      `https://ranking-dyno-gens98.leandrogoliv.dev.br/`.

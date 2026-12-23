@@ -3,8 +3,10 @@ import { createFileRoute } from '@tanstack/react-router'
 import { PageTitle } from '@/components/brand/PageTitle'
 import { sponsors } from '@/data/sponsors'
 import { SponsorGrid } from '@/features/sponsors/SponsorGrid'
+import { pageTitle } from '@/lib/pageTitle'
 
 export const Route = createFileRoute('/apoiadores')({
+  head: () => ({ meta: [{ title: pageTitle('Apoiadores') }] }),
   component: SponsorsPage,
 })
 
