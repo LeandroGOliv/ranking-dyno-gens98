@@ -9,6 +9,7 @@ const fullCar: RankedCar = {
   name: 'Gol GTI',
   category: 'TDT',
   whp: 132.5,
+  torque: 18.05,
   instagram: 'golgti',
   videoUrl: 'https://youtu.be/x',
   position: 1,
@@ -28,6 +29,18 @@ it('mostra posição, nome e whp formatado', () => {
   expect(screen.getByText('1')).toBeInTheDocument()
   expect(screen.getByText('Gol GTI')).toBeInTheDocument()
   expect(screen.getByText('132,5')).toBeInTheDocument()
+})
+
+it('mostra o torque formatado', () => {
+  renderRow(fullCar)
+
+  expect(screen.getByText('18,05 kgf.m')).toBeInTheDocument()
+})
+
+it('não mostra torque quando o carro não tem', () => {
+  renderRow({ ...fullCar, torque: undefined })
+
+  expect(screen.queryByText(/kgf/)).not.toBeInTheDocument()
 })
 
 it('abre o Instagram do carro em nova aba', () => {

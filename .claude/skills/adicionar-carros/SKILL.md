@@ -21,6 +21,7 @@ Leia todas as linhas recebidas (texto com `;`, CSV, tabela, print) e os carros q
 | `name`      | como veio, sem espaços sobrando; se vier todo em maiúsculas ou minúsculas, ajuste e avise   | `GOL GTI` → `Gol GTI`                      |
 | `category`  | sigla ou nome, sem diferenciar maiúsculas e acentos                                         | `dianteira turbo` → `TDT`                  |
 | `whp`       | vírgula é decimal; ponto seguido de 3 dígitos é milhar                                      | `132,5` → `132.5`; `1.012,5` → `1012.5`    |
+| `torque`    | em kgf.m, com a mesma leitura de números do whp; omita se não houver                        | `18,05kgf.m` → `18.05`                     |
 | `instagram` | só o usuário, sem `@`, URL ou parâmetros; omita se não houver                               | `instagram.com/golgti/?hl=pt` → `golgti`   |
 | `videoUrl`  | só `https` do YouTube, mantendo o minuto (`t=`); omita se não houver                        | `youtu.be/abc?t=95` → `https://youtu.be/…` |
 | `id`        | nome em minúsculas, sem acentos, pontos e apóstrofos; o resto vira `-`; se já existir, `-2` | `Gol GTI 2.0T` → `gol-gti-20t`             |
@@ -29,16 +30,16 @@ Leia todas as linhas recebidas (texto com `;`, CSV, tabela, print) e os carros q
 
 Mostre a tabela com todos os carros, na ordem recebida, usando os valores já normalizados:
 
-| #   | Nome | Categoria | whp | Instagram | Vídeo | Aviso |
-| --- | ---- | --------- | --- | --------- | ----- | ----- |
+| #   | Nome | Categoria | whp | Torque | Instagram | Vídeo | Aviso |
+| --- | ---- | --------- | --- | ------ | --------- | ----- | ----- |
 
 Logo abaixo, escreva "N linhas recebidas, N na tabela" e uma pergunta para cada aviso. Gera aviso:
 
 - campo obrigatório ausente ou ilegível (nome, categoria ou whp);
 - categoria incompleta ou ambígua (ex.: só "turbo");
-- whp com 2 ou mais casas decimais: mostre o valor original, sem arredondar;
+- whp ou torque com 3 ou mais casas decimais: mostre o valor original, sem arredondar;
 - whp que pode ser lido de duas formas (ex.: `1.012`) ou fora do comum (abaixo de 40 ou acima de 1500);
-- unidade diferente de whp (cv, hp no motor);
+- unidade diferente de whp (cv, hp no motor) ou, no torque, de kgf.m (Nm);
 - vídeo que não é do YouTube;
 - possível repetido, na lista ou em `cars.ts`: mesmo Instagram, ou mesmo nome na mesma categoria.
   Cada carro passa uma única vez, então pergunte se é outro carro, uma correção ou para ignorar.

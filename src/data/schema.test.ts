@@ -14,6 +14,8 @@ describe('carSchema', () => {
   it.each([
     ['carro só com os campos obrigatórios', {}],
     ['whp com uma casa decimal', { whp: 132.5 }],
+    ['whp com duas casas decimais', { whp: 152.72 }],
+    ['torque com duas casas decimais', { torque: 18.05 }],
     ['whp com imprecisão de ponto flutuante', { whp: 1000.1 }],
     ['instagram com ponto e sublinhado', { instagram: 'vectra_gsi.rs' }],
     ['vídeo youtu.be com minuto', { videoUrl: 'https://youtu.be/abc?t=95' }],
@@ -25,7 +27,9 @@ describe('carSchema', () => {
   it.each([
     ['whp zero', { whp: 0 }],
     ['whp negativo', { whp: -5 }],
-    ['whp com duas casas decimais', { whp: 132.45 }],
+    ['whp com três casas decimais', { whp: 132.455 }],
+    ['torque zero', { torque: 0 }],
+    ['torque com três casas decimais', { torque: 18.055 }],
     ['categoria inexistente', { category: 'AWD' }],
     ['nome vazio', { name: '' }],
     ['nome só com espaços', { name: '   ' }],

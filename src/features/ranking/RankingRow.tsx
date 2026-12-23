@@ -2,7 +2,7 @@ import { BrushLabel } from '@/components/brand/BrushLabel'
 import { instagramUrl } from '@/lib/links'
 import { cn } from '@/lib/utils'
 
-import { formatWhp } from './format'
+import { formatNumber } from './format'
 import type { RankedCar } from './ranking'
 
 type RankingRowProps = {
@@ -44,10 +44,17 @@ export function RankingRow({ car, showCategory }: RankingRowProps) {
           )}
         </div>
       </div>
-      <span className="shrink-0 text-right font-display text-[1.75rem] leading-none font-black italic md:text-[2rem]">
-        {formatWhp(car.whp)}
-        <small className="ml-0.5 text-[0.45em] font-bold text-[#ccc] not-italic">whp</small>
-      </span>
+      <div className="shrink-0 text-right font-display leading-none">
+        <span className="text-[1.75rem] leading-none font-black italic md:text-[2rem]">
+          {formatNumber(car.whp)}
+          <small className="ml-0.5 text-[0.45em] font-bold text-[#ccc] not-italic">whp</small>
+        </span>
+        {car.torque && (
+          <span className="mt-1 block text-xs font-bold text-muted-foreground md:text-sm">
+            {`${formatNumber(car.torque)} kgf.m`}
+          </span>
+        )}
+      </div>
       {/* The slot stays when there is no video, so the whp column lines up across rows. */}
       <span className="flex w-8 shrink-0 justify-center">
         {car.videoUrl && (
