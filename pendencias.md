@@ -8,8 +8,8 @@ valor provisório, registre aqui; ao resolver, apague o item. No fim do projeto 
 
 - [ ] **Logo do evento** — `public/event-logo.png` é a arte provisória, de 411×276 e com fundo.
 
-- [ ] **Carros de exemplo** — `src/data/cars.ts` tem 16 carros fictícios (Instagram `exemplo_*` e vídeos
-      `exemplo` não existem). Substituir pelos reais na Task 12.
+- [ ] **Nomes dos carros** — há nomes repetidos na mesma categoria (Celta 1.8, Kadett e Chevette); o
+      mantenedor vai refinar.
 
 - [ ] **Logos dos patrocinadores** — `public/sponsors/*.png` são recortes de 181×181 da arte dos vídeos.
 
