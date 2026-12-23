@@ -33,7 +33,7 @@ const html = `<!doctype html>
   span { color: #ff2a1f; }
 </style>
 <img src="${logo}" alt="">
-<div>Quem tem mais <span>cavalo</span> na roda?</div>`
+<div>Quem tem mais <span>potência</span>?</div>`
 
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 } })

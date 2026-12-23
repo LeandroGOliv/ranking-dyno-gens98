@@ -17,12 +17,12 @@ export function Hero() {
       />
       <div>
         <h1 className="font-display text-4xl leading-none font-black uppercase italic md:text-5xl">
-          Quem tem mais <span className="text-glow">cavalo</span> na roda?
+          Quem tem mais <span className="text-glow">potência</span>?
         </h1>
         <p className="mx-auto mt-3 mb-5 max-w-[460px] text-sm leading-relaxed text-[#ccc] md:mx-0 md:text-base">
           O <strong>Ranking Dyno RS</strong> é o evento gratuito do canal <strong>Gens98</strong>:
-          os carros da galera sobem no dinamômetro, uma passada cada, e a potência nas rodas (whp)
-          define o ranking de cada categoria e o Ranking Supremo.
+          os carros sobem no dinamômetro, uma passada cada, e a potência nas rodas (whp) define o
+          ranking de cada categoria e o Ranking Supremo.
         </p>
         <div className="flex justify-center gap-3 md:justify-start">
           <Link
@@ -33,7 +33,7 @@ export function Hero() {
             Ver ranking
           </Link>
           <a
-            href={channel.youtubeUrl}
+            href={channel.playlistUrl}
             target="_blank"
             rel="noopener noreferrer"
             className={`${ctaClass} border-[#444] hover:border-foreground max-md:hidden`}
