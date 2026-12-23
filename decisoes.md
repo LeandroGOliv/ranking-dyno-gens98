@@ -15,3 +15,24 @@ conteúdo (links, arquivos, textos) fica em `pendencias.md`.
 - **Logos de 181×181.** São recortes da arte, com o fundo preto dela; em telas de alta densidade ficam
   um pouco suaves.
 - **Frase da página:** "Quem tornou o Ranking Dyno RS possível. Toque em um card para conhecer."
+
+## Task 8: página inicial
+
+- **Textos (rascunho para revisar):**
+  - Título: "Quem tem mais cavalo na roda?"
+  - Apresentação: "O Ranking Dyno RS é o evento gratuito do canal Gens98: os carros da galera sobem no
+    dinamômetro, uma passada cada, e a potência nas rodas (whp) define o ranking de cada categoria e
+    o Ranking Supremo."
+  - Canal: "Carros, projetos e o Ranking Dyno RS."
+- **Título também no celular.** No mockup ele só aparece no desktop; mantive nos dois porque a página
+  precisa de um título principal (acessibilidade e busca).
+- **Logo do evento.** Usei a arte de 411×276 com as bordas esmaecidas, porque ela tem fundo e um texto
+  cortado embaixo. Uma versão em PNG transparente dispensa esse efeito.
+- **Cores dos botões YouTube e Instagram** um pouco mais escuras que no mockup, para o texto branco ter
+  contraste suficiente.
+- **Playlist:** a incorporação está pronta e aparece quando `playlistId` for preenchido em
+  `src/data/channel.ts`.
+- **`foto-canal.jpg` virou `channel.jpg`** em `public/` (o plano pedia uma cópia; renomeei para não ter
+  dois arquivos iguais).
+- **Prêmios alinhados no desktop**, como você pediu. No lugar das siglas, o bloco do Supremo mostra a
+  frase "Todas as categorias juntas", para não sobrar um vão entre o título e os prêmios.
