@@ -8,3 +8,13 @@ it('renderiza um h1 com o texto completo, incluindo o destaque', () => {
 
   expect(screen.getByRole('heading', { level: 1, name: 'Ranking Supremo' })).toBeInTheDocument()
 })
+
+it('com joined, o destaque continua a mesma palavra', () => {
+  render(
+    <PageTitle accent="dores" joined>
+      Apoia
+    </PageTitle>,
+  )
+
+  expect(screen.getByRole('heading', { level: 1, name: 'Apoiadores' })).toBeInTheDocument()
+})

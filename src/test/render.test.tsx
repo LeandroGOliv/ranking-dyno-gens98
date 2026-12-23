@@ -7,9 +7,7 @@ import { renderWithRouter } from './render'
 it('renderiza a rota de initialPath quando não recebe ui', async () => {
   await renderWithRouter(undefined, { initialPath: '/apoiadores' })
 
-  expect(
-    await screen.findByRole('heading', { level: 1, name: 'Patrocinadores' }),
-  ).toBeInTheDocument()
+  expect(await screen.findByRole('heading', { level: 1, name: 'Apoiadores' })).toBeInTheDocument()
 })
 
 it('dá contexto de rotas a um componente com <Link>', async () => {

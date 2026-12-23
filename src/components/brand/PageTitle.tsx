@@ -6,10 +6,12 @@ type PageTitleProps = {
   children: ReactNode
   /** Trailing word(s) shown in red, e.g. "Supremo" in "Ranking Supremo". */
   accent: string
+  /** Joins the accent to the text as a single word, e.g. "Apoia" + "dores". */
+  joined?: boolean
   className?: string
 }
 
-export function PageTitle({ children, accent, className }: PageTitleProps) {
+export function PageTitle({ children, accent, joined = false, className }: PageTitleProps) {
   return (
     <h1
       className={cn(
@@ -17,7 +19,9 @@ export function PageTitle({ children, accent, className }: PageTitleProps) {
         className,
       )}
     >
-      {children} <span className="text-glow">{accent}</span>
+      {children}
+      {!joined && ' '}
+      <span className="text-glow">{accent}</span>
     </h1>
   )
 }
