@@ -31,14 +31,24 @@ function checkUniqueIds(ctx: z.core.ParsePayload<{ id: string }[]>) {
 export const categoryIdSchema = z.enum(['TDA', 'TDT', 'TTA', 'TTT'])
 export type CategoryId = z.infer<typeof categoryIdSchema>
 
+/** Positive number with at most 2 decimal places, as measured by the dyno. */
+function measurementSchema(field: string) {
+  return z
+    .number()
+    .positive(`${field} deve ser maior que zero`)
+    .refine(
+      (value) => Math.round(value * 100) / 100 === value,
+      `${field} deve ter no máximo 2 casas decimais`,
+    )
+}
+
 export const carSchema = z.object({
   id: slugSchema,
   name: nameSchema,
   category: categoryIdSchema,
-  whp: z
-    .number()
-    .positive('whp deve ser maior que zero')
-    .refine((whp) => Math.round(whp * 10) / 10 === whp, 'whp deve ter no máximo 1 casa decimal'),
+  whp: measurementSchema('whp'),
+  /** In kgf.m. */
+  torque: measurementSchema('torque').optional(),
   instagram: z
     .string()
     .regex(/^[A-Za-z0-9._]{1,30}$/, 'instagram deve ser só o usuário, sem @ e sem URL')

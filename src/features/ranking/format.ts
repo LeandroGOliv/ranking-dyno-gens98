@@ -1,5 +1,6 @@
-const whpFormatter = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 })
+const formatter = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 2 })
 
-export function formatWhp(whp: number): string {
-  return whpFormatter.format(whp)
+/** Formats a dyno measurement (whp or torque) in pt-BR. */
+export function formatNumber(value: number): string {
+  return formatter.format(value)
 }
