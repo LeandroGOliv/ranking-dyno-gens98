@@ -3,7 +3,7 @@
 Site só-frontend do evento **Gens98 Ranking Dyno RS**, do canal de carros Gens98: home com o evento,
 prêmios e canal; rankings de potência nas rodas (whp) — Supremo + 4 categorias (TDA, TDT, TTA, TTT);
 e página de patrocinadores. Os dados são módulos TypeScript em `src/data/`, validados por Zod e por
-testes; deploy estático na Vercel.
+testes; deploy estático na Vercel, em migração para uma VPS com Coolify (imagem Docker com Nginx).
 
 - Spec (ler antes de qualquer task): `docs/superpowers/specs/2026-12-22-ranking-dyno-design.md`
 - Mockups: `docs/superpowers/specs/mockups/`
@@ -29,6 +29,20 @@ Task 3).
 
 Verificação antes de abrir PR (os que já existirem):
 `pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm test:e2e`
+
+### Docker
+
+O Coolify publica a partir do `Dockerfile`: um estágio gera a `dist/` e o outro a serve com Nginx
+(`nginx.conf`).
+
+```sh
+docker build --build-arg SITE_URL=https://exemplo.com -t ranking-dyno .
+docker run --rm -p 8080:80 ranking-dyno   # http://localhost:8080
+```
+
+`SITE_URL` é o endereço público do site, usado na `og:image`. É lida no build: ao trocar o domínio,
+gere a imagem de novo. Sem ela, valem as variáveis da Vercel; fora da Vercel, a prévia de
+compartilhamento fica sem imagem.
 
 ## Git e GitHub
 
