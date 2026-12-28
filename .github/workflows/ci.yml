@@ -43,3 +43,40 @@ jobs:
           name: playwright-report
           path: playwright-report/
           retention-days: 7
+
+  docker:
+    name: docker
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - run: docker build --build-arg SITE_URL=https://exemplo.com -t ranking-dyno .
+      - run: docker run -d --name ranking-dyno -p 8080:80 ranking-dyno
+
+      - name: Wait for a healthy container
+        run: |
+          for _ in $(seq 60); do
+            [ "$(docker inspect -f '{{.State.Health.Status}}' ranking-dyno)" = healthy ] && exit 0
+            sleep 1
+          done
+          exit 1
+
+      - name: Check routes, cache and preview image
+        run: |
+          base=http://127.0.0.1:8080
+          for path in / /ranking/tdt; do
+            curl -fsS "$base$path" -o page.html
+            grep -q '<div id="root">' page.html
+            grep -q 'content="https://exemplo.com/og-image.png"' page.html
+            curl -fsSI "$base$path" | grep -i '^cache-control: no-cache'
+          done
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$base/assets/nao-existe.js")" = 404
+          asset=$(grep -o '/assets/[^"]*\.js' page.html | head -n 1)
+          curl -fsSI "$base$asset" | grep -i '^cache-control: .*immutable'
+
+      - name: Check that Node is not in the final image
+        run: docker run --rm ranking-dyno sh -c '! command -v node && ! find / -name node_modules -not -path "/proc/*" | grep .'
+
+      - if: failure()
+        run: docker logs ranking-dyno
